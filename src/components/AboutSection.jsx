@@ -23,7 +23,7 @@ export default function AboutSection() {
           {/* Left Column: Direct Narrative (7 cols) */}
           <div className="lg:col-span-7 space-y-6 text-silver-400 text-base sm:text-lg leading-relaxed font-normal">
             <p className="text-silver-200 font-medium text-xl sm:text-2xl leading-snug">
-              I am a software engineer focused on building robust full-stack platforms and computational software with structural clarity and architectural discipline.
+              I am a Aspiring software engineer focused on building robust full-stack platforms and computational software with structural clarity and architectural discipline.
             </p>
 
             <p>
